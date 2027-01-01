@@ -1,0 +1,21 @@
+<!doctype html><meta charset="utf-8"><title>MAYDAY Controller</title>
+<style>
+*{box-sizing:border-box}body{width:350px;background:#141618;color:#f5f3ed;margin:0;padding:16px;font:13px system-ui;color-scheme:dark}
+header,footer,label,#sticks{display:flex;align-items:center;justify-content:space-between}
+header{font:bold 20px system-ui}span,summary,output{color:#ff874f}span{font:12px monospace}
+section{padding:10px 0;border-bottom:1px solid #393b3e}
+input{accent-color:#ff793e;cursor:pointer}input[type=range]{width:100%;margin:6px 0 9px}
+label{min-height:23px}select,button{background:#292c31;border:1px solid #505258;border-radius:4px;padding:4px;color:white;cursor:pointer}
+select{width:185px}summary{cursor:pointer;padding:9px 0;font-weight:600}
+footer,small{color:#bdc3c6;font-size:12px}footer{margin-top:12px}
+#sticks{justify-content:space-around}i{display:block;width:52px;height:52px;border-radius:50%;background:linear-gradient(#45494d,#45494d) center/100% 1px no-repeat,linear-gradient(#45494d,#45494d) center/1px 100% no-repeat;border:1px solid #505258}
+b{display:block;background:#ff793e;width:10px;height:10px;border-radius:50%;margin:20px}
+#pressed{width:150px;overflow-wrap:anywhere}details label{margin-bottom:5px}
+</style>
+<header>MAYDAY <span>CONTROLLER / 02</span></header>
+<section><div id="sticks"><i title="Move"><b></b></i><i title="Look"><b></b></i><small id="pressed">Press a controller button to test</small></div></section>
+<section id="ranges"></section>
+<section id="options"></section>
+<details><summary>Button assignments</summary><small>Hold the modifier with ← ↑ → for weapons 1–3 or ↓ for chat. Share and PS may be reserved by macOS.</small><section id="bindings"></section></details>
+<footer>F8 pauses controls in game<button>Reset defaults</button></footer>
+<script src="config.js"></script><script src="popup.js"></script>

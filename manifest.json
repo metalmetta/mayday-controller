@@ -1,0 +1,5 @@
+{
+ "manifest_version":3,"name":"MAYDAY Controller","version":"2.0","permissions":["storage"],"action":{"default_popup":"popup.html","default_title":"MAYDAY Controller"},
+ "description":"DualShock controls while MAYDAY holds pointer lock. Press F8 to toggle.",
+ "content_scripts":[{"matches":["https://habna4qg6btn.opengamesandbox.com/*"],"all_frames":true,"js":["config.js","look.js"]}]
+}
